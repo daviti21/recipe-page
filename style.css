@@ -1,0 +1,349 @@
+@media screen and (max-width: 768px) {
+   body{
+    margin: 0;
+    
+    font-family: "Serif-fonts", Arial, sans-serif;
+    width: 100%;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    min-height: 100vh;
+   } 
+   .container{
+    width: 90%;
+     
+   }
+   img{
+    width:100%; 
+    height: 220px;
+
+   }
+    .second{
+      padding-left: 1.5rem;
+      padding-right: 1.5rem
+    }
+   
+   p{
+    color:rgb(127,123,120);
+    max-width: 37ch;
+    
+    font-family: 'Cambria', 'Cochin', Georgia, Times, 'Times New Roman', serif;
+    font-size: 1.2rem;
+
+   }
+   .title{
+    
+    font-size: 3rem;
+       font-family: 'Brygada 1918';
+     font-style: italic;
+    color:rgb(50,48,47);
+   }
+   
+    
+   .preparation{
+    width: 95%;
+    background: rgb(167, 83, 212, 0.1);
+    border-radius: 5px;
+     color: rgb(127,123,120);
+   display: flex;
+   flex-direction: column;
+   margin-top: 2.5rem;
+   font-size: 1.2rem;
+   }
+   .preparation-title{
+    color: purple;
+    margin-left: 1rem;
+    margin-bottom: -0.5rem;
+   }
+    
+      
+    
+   strong{
+    color:rgb(29, 5, 5);
+   }
+ ul {   
+    color: rgb(64, 24, 24);
+       }
+li{
+  margin-bottom: 0.5rem;
+  padding-left: 1.5rem;
+  padding-top: 0.5rem;
+}
+
+ 
+.preparation ul li{
+ 
+ color: rgba(65, 17, 17, 0.951);
+
+ 
+}
+.total{ 
+  max-width: 24ch;
+}
+.bulet::marker, .total::marker{
+  color: purple;
+}
+.ingredients h1{
+  margin-left: 1.5rem;
+  color: rgb(131,68,53);
+    font-family: 'Brygada 1918';
+      
+}
+.ingredients{
+  margin-top: 2.5rem;
+  max-width: 35ch;
+  margin-bottom: 3rem;;
+  color: rgb(127,123,120);
+}
+.ingredients ul li::marker{ 
+  color: rgb(131,68,53);
+  
+}
+.instructions{
+  max-width: 33ch;
+  margin-bottom: 3rem;
+  margin-top: 2.5rem;
+   font-size: 1.2rem
+}
+.p{
+  color: rgb(127,123,120);
+  font-size: 1.2rem;
+  max-width: 25ch;
+}
+.instructions h1{
+  margin-left: 1.5rem;
+  color: rgb(131,68,53);
+    font-family: 'Brygada 1918';
+     
+}
+.instructions ol li{
+  color: rgb(131,68,53);
+  padding-left: 1.5rem;
+  margin-top: 1rem;
+  font-size: 1.2rem;
+}
+.nutrition{
+margin-top: 2.5rem;
+max-width: 37ch;
+margin-bottom: 2rem;
+color:rgb(127,123,120);
+font-size: 1.2rem;
+}
+.nutrition h1{
+  margin-left: 1.5rem;
+  color: rgb(131,68,53);
+    font-family: 'Brygada 1918';
+    
+}
+.subtitle{
+  color: rgba(40, 12, 2, 0.555);
+  margin-left: 1.5rem;
+  max-width: 34ch;
+}
+.cal{
+  margin-left: 4rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  color: rgb(127,123,120);
+}
+.cal-bold{
+  font-weight: bold;
+  color:  rgb(131,68,53);
+  display: inline-block;
+  margin-left: 1rem;
+}
+p .cal{
+  margin-left: 1rem;
+}
+}
+@media screen and (min-width:769px){
+
+ body{
+   margin: 0;
+ 
+    font-family: "Serif-fonts", Arial, sans-serif;
+    width: 100%;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    min-height: 100vh;
+      background: rgb(243,229,216);
+   }   
+
+.container{
+width: 700px;
+margin: auto;
+margin-top: 8rem;
+margin-bottom: 3rem;
+background: white;
+padding-bottom: 3.5rem;
+border-radius: 10px;
+}
+.first{
+  display: flex;
+  justify-content:center ;
+  width: 100%;
+   
+}
+img{
+    width:90%;
+    height: 300px;
+    border-radius: 10px;
+    margin-left: 2rem;
+    margin-right: 2rem;
+    margin-top: 2rem;
+}
+.title{
+margin-left:2rem;
+font-size: 2.5rem;
+color:rgb(47,45,44);
+}
+ p{
+    color:rgb(127,123,120);
+     margin-left: 2rem;
+    margin-right: 2rem;
+    font-family: 'Cambria', 'Cochin', Georgia, Times, 'Times New Roman', serif;
+    font-size: 1.1rem;
+
+   }
+   .title{
+    
+    font-size: 3rem;
+     font-family: 'Brygada 1918';
+     font-style: italic;
+    color:rgb(50,48,47);
+   }
+   
+    
+   .preparation{
+    width: 90%;
+    background: rgb(255,247,252);
+    border-radius: 5px;
+     color: rgb(127,123,120);
+   display: flex;
+   flex-direction: column;
+   margin-top: 2.5rem;
+   font-size: 1.1rem;
+   margin-left: 2rem;
+   }
+   .preparation-title{
+    color: purple;
+    margin-left: 1rem;
+    margin-bottom: -0.5rem;
+   }
+    
+      
+    
+   strong{
+    color:rgb(29, 5, 5);
+    margin-left: -0.5rem;
+   }
+ ul {   
+    color: rgb(64, 24, 24);
+       }
+li{
+  margin-bottom: 0.5rem;
+  padding-left: 1.5rem;
+  padding-top: 0.5rem;
+}
+
+ 
+.preparation ul li{
+ 
+ color: rgba(65, 17, 17, 0.951);
+
+ 
+}
+ 
+.bulet::marker, .total::marker{
+  color: purple;
+}
+.ingredients h1{
+  margin-left: 1.5rem;
+  color: rgb(131,68,53);
+    font-family: 'Brygada 1918';
+  
+}
+.ingredients{
+  margin-top: 2.5rem;
+ margin-left: 0.5rem;
+  margin-bottom: 3rem;;
+  color: rgb(127,123,120);
+}
+.ingredients ul li::marker{ 
+  color: rgb(131,68,53);
+  
+}
+.instructions{
+ margin-left: 0.5rem;
+  margin-bottom: 3rem;
+  margin-top: 2.5rem;
+   font-size: 1.1rem;
+     max-width: 74ch;
+}
+.p{
+  color: rgb(127,123,120);
+  font-size: 1rem;
+  
+}
+.instructions h1{
+  margin-left: 1.5rem;
+  color: rgb(131,68,53);
+    font-family: 'Brygada 1918';
+     
+}
+.instructions ol li{
+  color: rgb(131,68,53);
+  padding-left: 1.5rem;
+  margin-top: 1rem;
+  font-size: 1.1rem;
+}
+.nutrition{
+margin-top: 2.5rem;
+ margin-left: 0.5rem;
+margin-bottom: 2rem;
+color:rgb(127,123,120);
+font-size: 1.2rem;
+}
+.nutrition h1{
+  margin-left: 1.5rem;
+  color: rgb(131,68,53);
+    font-family: 'Brygada 1918';
+    
+}
+.subtitle{
+  color: rgba(40, 12, 2, 0.555);
+  margin-left: 1.5rem;
+ 
+}
+.cal{
+  margin-left: 8rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  color: rgb(127,123,120);
+}
+.cal-bold{
+  font-weight: bold;
+  color:  rgb(131,68,53);
+  display: inline-block;
+  margin-left: 1rem;
+}
+p .cal{
+  margin-left: 4rem;
+}
+ 
+  hr{
+    width: 90%;
+    margin-left: 2rem;
+  }  
+ 
+    
+}
+
+@media screen and (min-width:769px) and (max-width:900px){
+  .comtainer{
+    width: 550px;
+  }
+}
